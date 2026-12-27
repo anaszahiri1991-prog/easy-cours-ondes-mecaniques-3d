@@ -1,0 +1,6 @@
+{
+  "name": "محاكي الموجات الميكانيكية ثلاثي الأبعاد | 3D Mechanical Waves Lab",
+  "description": "مختبر ثلاثي الأبعاد تفاعلي لمحاكاة الموجات الميكانيكية المتوالية (الحبل، الزنبرك، سطح الماء، انتشار الصوت، الناقوس المفرغ، وتراكب الموجات) وفق المنهاج العلمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
